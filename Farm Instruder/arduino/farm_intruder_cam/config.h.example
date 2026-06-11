@@ -1,0 +1,14 @@
+#ifndef CONFIG_H
+#define CONFIG_H
+
+// WiFi Credentials
+const char* ssid = "YOUR_WIFI_SSID_HERE";
+const char* password = "YOUR_WIFI_PASSWORD_HERE";
+
+// Server Configuration (e.g. "http://yourdomain.com/upload.php")
+const String serverUrl = "http://YOUR_SERVER_DOMAIN_HERE/upload.php";
+
+// Secret API Key (must match the API_KEY defined on the server config.php)
+const String apiKey = "YOUR_SECRET_API_KEY_HERE";
+
+#endif
